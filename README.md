@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/icon.png" width="128" alt="RustEeayFill icon"></p>
+<p align="center"><img src="icon.png" width="128" alt="RustEeayFill icon"></p>
 <h1 align="center">RustEeayFill</h1>
 <p align="center">A file manager for Linux, written in Rust with GTK4, with verified file copies.</p>
 
